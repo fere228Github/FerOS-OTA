@@ -1,13 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1795089944,
-      "filename": "FerOS-1.8.3-20261119-UNOFFICIAL-Mi8937_4_19.zip",
-      "id": "cb619932f9a8f073d48fd56b2b86478f5e0ad893be13f434134fd2002e1a0077",
+      "datetime": 1795744104,
+      "filename": "FerOS-2.0-20261127-UNOFFICIAL-Mi8937_4_19.zip",
+      "id": "b05527d31f60e568cc619a3287797da8303c58a86daf5bbcae8e15eef43aac4f",
       "romtype": "unofficial",
-      "size": 910001388,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v1.8.3/FerOS-1.8.3-20261119-UNOFFICIAL-Mi8937_4_19.zip",
-      "version": "1.8.3"
+      "size": 917504876,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.0/FerOS-2.0-20261127-UNOFFICIAL-Mi8937_4_19.zip",
+      "version": "2.0",
+      "changelog": "## 2.0 — 2026-11-27 (собрано, готово к тесту)\n\n### Изменено\n- **База — LineageOS 18.1** (вместо чистого AOSP 12): проверенный стек Mi-Thorium\n  `a11/master` + ядро 4.19. Возвращены рабочие Wi‑Fi/камера и вендорные HAL,\n  а упаковка OTA больше не упирается в SELinux-метки отсутствующих путей.\n- VINTF-совместимость подтверждена `checkvintf` (патч `mithorium-common`,\n  `target-level=3`, product compatibility matrix).\n\n### Добавлено\n- **FerOS Care** — дашборд приватности/сети/батареи (привилегированный).\n- **FerOS Drop** — QS-плитка быстрой отправки файла.\n- **FerOS Update** — свой Updater с changelog из `ota.json`.\n- **FerOS Beam v2** — QR-паринг + HTTPS/TLS, порт 8918 (ZXing).\n- Все приложения запечены как системные: Beam, Setup, Beam v2, Care, Drop,\n  Update, Trebuchet, Termux, Hacker\u0027s Keyboard, тема FerOSAccent.\n- Анти-телеметрия (`init.feros.rc`) и NetHunter rootless-база — как в 1.8.3.\n\n### Известные ограничения\n- Прошивка **не тестирована на устройстве** — проверку проводит пользователь.\n- Root/Magisk не трогались (по отдельной просьбе).\n- FerAI в состав не входит."
     }
   ]
 }
