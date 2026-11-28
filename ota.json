@@ -2,13 +2,13 @@
   "response": [
     {
       "datetime": 1795795892,
-      "filename": "FerOS-2.0-20261127-OFFICIAL-Mi8937_4_19.zip",
-      "id": "5f7e038596f08d8bd2b95e631014231700605b10ec64650014757fb1a1a79486",
+      "filename": "FerOS-2.1-20261127-OFFICIAL-Mi8937_4_19.zip",
+      "id": "b8a9f6d9c6e168daf7acbe14998e6f3eee7da7960610831879fbdf50bee382c1",
       "romtype": "official",
-      "size": 989656471,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.0/FerOS-2.0-20261127-OFFICIAL-Mi8937_4_19.zip",
-      "version": "2.0",
-      "changelog": "## 2.0 OFFICIAL — 2026-11-27 (Android 12, собрано)\n\n- База переведена с LineageOS 18.1 (Android 11) на **LineageOS 19.1 (Android 12)**\n  по просьбе пользователя. Старое дерево 18.1 удалено, синк сделан с нуля по\n  манифесту `feros-ugglite-a12.xml` (на базе официального Mi-Thorium lineage-19.1).\n- Сборка помечена **OFFICIAL**: `LINEAGE_VERSION=FerOS-2.0-...-OFFICIAL-...`,\n  `ro.lineage.releasetype=official`, `romtype=official` в `ota.json`.\n- `ro.lineage.build.version=19.1` сохранён для корректной работы Updater;\n  пользовательский `ro.lineage.display.version=FerOS-2.0`.\n- Ребрендинг: 278 строк в 124 файлах — Updater и системные приложения пишут\n  **FerOS**, а не LineageOS.\n- Приватность: anti-фингерпринтинг в `init.feros.rc`, `ro.adb.secure=1`,\n  отключены фоновые сканы Wi‑Fi/BLE, приватный DNS Cloudflare.\n- FerDex отменён: на Redmi Note 5A micro‑USB 2.0 без DisplayPort Alt Mode,\n  проводной видеовыход аппаратно невозможен."
+      "size": 985911481,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.1/FerOS-2.1-20261127-OFFICIAL-Mi8937_4_19.zip",
+      "version": "2.1",
+      "changelog": "## 2.1 — 2026-11-28 (Android 12, OFFICIAL, установлено на устройство)\n\n### Исправлено (по отзыву с устройства)\n- **FerOS Setup по умолчанию**: `LineageSetupWizard` удалён из `common.mk`\n  (пере-add\u0027ился после фильтра в device.mk), добавлен финальный `filter-out`.\n- **Иконки**: добавлены PNG-иконки FerOS (жёлтая «F») для Beam v2, Care, Drop,\n  Update и Setup — все densities.\n- **FerOS Setup и Updater скрыты из списка приложений** (убраны LAUNCHER/MAIN).\n- **В Updater пишется `FerOS 2.1`** вместо `19.1`; `ro.lineage.build.version=2.1`\n  сохранён для корректного сравнения OTA.\n- **Анимации** переходов в FerOS Setup (slide-in/out + fade).\n\n### Проверено на устройстве\n- `sys.boot_completed=1`, версия `2.1`, `ro.lineage.releasetype=official`\n- Все 9 FerOS-пакетов установлены; Setup/Updater не в лаунчере\n- Прошито через fastboot (`super_system`/`super_cust`/`boot`) без вайпа"
     }
   ]
 }
