@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1795795892,
-      "filename": "FerOS-2.1-20261127-OFFICIAL-Mi8937_4_19.zip",
-      "id": "b8a9f6d9c6e168daf7acbe14998e6f3eee7da7960610831879fbdf50bee382c1",
+      "datetime": 1796005800,
+      "filename": "FerOS-2.2-20261130-OFFICIAL-Mi8937_4_19.zip",
+      "id": "6687a1b348695d3cde13f2b0366824e5b44c3f9ecb9a490d16850e82f2900a79",
       "romtype": "official",
-      "size": 985911481,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.1/FerOS-2.1-20261127-OFFICIAL-Mi8937_4_19.zip",
-      "version": "2.1",
-      "changelog": "## 2.1 — 2026-11-28 (Android 12, OFFICIAL, установлено на устройство)\n\n### Исправлено (по отзыву с устройства)\n- **FerOS Setup по умолчанию**: `LineageSetupWizard` удалён из `common.mk`\n  (пере-add\u0027ился после фильтра в device.mk), добавлен финальный `filter-out`.\n- **Иконки**: добавлены PNG-иконки FerOS (жёлтая «F») для Beam v2, Care, Drop,\n  Update и Setup — все densities.\n- **FerOS Setup и Updater скрыты из списка приложений** (убраны LAUNCHER/MAIN).\n- **В Updater пишется `FerOS 2.1`** вместо `19.1`; `ro.lineage.build.version=2.1`\n  сохранён для корректного сравнения OTA.\n- **Анимации** переходов в FerOS Setup (slide-in/out + fade).\n\n### Проверено на устройстве\n- `sys.boot_completed=1`, версия `2.1`, `ro.lineage.releasetype=official`\n- Все 9 FerOS-пакетов установлены; Setup/Updater не в лаунчере\n- Прошито через fastboot (`super_system`/`super_cust`/`boot`) без вайпа"
+      "size": 985916786,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.2/FerOS-2.2-20261130-OFFICIAL-Mi8937_4_19.zip",
+      "version": "2.2",
+      "changelog": "## 2.2 — 2026-11-30 (Android 12, OFFICIAL)\n\n### Исправлено\n- **Иконки**: принудительно добавлены `android:icon/@mipmap/ic_launcher` во все\n  FerOS-приложения (у Drop иконка отсутствовала из-за конфликта с tile-иконкой).\n- **FerOS Setup расширен**: переключатели Magisk, автообновлений, Bluetooth и\n  анимаций; выбор сохраняется в `feros_setup` SharedPreferences.\n- **Updater**: `private_dns_mode=opportunistic` — устранена ошибка\n  `unable to resolve host raw.githubusercontent.com` при раннем старте.\n- **Анимации** Material-стиля в FerOS Setup, Beam v2 и Drop (slide/fade).\n\n### Проверено системой\n- Диагностика устройства: нет ошибок в logcat, 9.2 ГБ свободно, все сервисы живы.\n- Подпись оставлена `test-keys` намеренно — смена ключей сломала бы OTA с 2.1."
     }
   ]
 }
