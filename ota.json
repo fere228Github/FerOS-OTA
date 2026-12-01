@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1796005900,
-      "filename": "FerOS-2.2.3-20261130-OFFICIAL-Mi8937_4_19.zip",
-      "id": "b66d8dd3a11a9d41f6f837db9bc7939212ed123af3da8316432d9eee23b967ec",
+      "datetime": 1796183900,
+      "filename": "FerOS-2.4-20261201-OFFICIAL-Mi8937_4_19.zip",
+      "id": "73015db163d5c49a30a19bd62fb520b97a5ecb52b68cad9b4a91b3783912e2b0",
       "romtype": "official",
-      "size": 986074657,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.2.3/FerOS-2.2.3-20261130-OFFICIAL-Mi8937_4_19.zip",
-      "version": "2.2.3",
-      "changelog": "## 2.2.3 — 2026-11-30 (Android 12, OFFICIAL)\n\n- **FStore запечён в ROM** как `system/priv-app` с `INSTALL_PACKAGES` в whitelist.\n  Проверен полный цикл: каталог плагинов → установка примера\n  `com.feros.plugin.sample` через `PackageInstaller` — успешно.\n- Добавлен репозиторий сообщества `FerOS-Plugins` + SDK `docs/PLUGIN_SDK.md`.\n- Все артефакты сборки перенесены на D: (`D:\\FerOS-out` с junction на старый путь)."
+      "size": 986124128,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.4/FerOS-2.4-20261201-OFFICIAL-Mi8937_4_19.zip",
+      "version": "2.4",
+      "changelog": ""
     }
   ]
 }
