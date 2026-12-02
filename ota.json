@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1796183900,
-      "filename": "FerOS-2.4-20261201-OFFICIAL-Mi8937_4_19.zip",
-      "id": "73015db163d5c49a30a19bd62fb520b97a5ecb52b68cad9b4a91b3783912e2b0",
+      "datetime": 1796219300,
+      "filename": "FerOS-2.5-20261202-OFFICIAL-Mi8937_4_19.zip",
+      "id": "6d464047bd4f92674b4df11d859a4825191551e82f96e64d19cc52147d7b03d0",
       "romtype": "official",
-      "size": 986124128,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.4/FerOS-2.4-20261201-OFFICIAL-Mi8937_4_19.zip",
-      "version": "2.4",
-      "changelog": ""
+      "size": 986082799,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.5/FerOS-2.5-20261202-OFFICIAL-Mi8937_4_19.zip",
+      "version": "2.5",
+      "changelog": "## 2.5 — 2026-12-02 (Android 12, OFFICIAL)\n\nПоследнее обновление перед переходом на Android 13 (FerOS 3.0).\n\n- **FerOS New Year**: отсчёт дней до 1 января 2027 с правильным склонением,\n  в 00:00 — анимация «С НОВЫМ ГОДОМ» + ёлка с игрушками + «2027», затем\n  приложение само отключается и удаляет данные\n- Исправлены иконки: newyear и plugin-sample (round/обычные)\n- Все обновлённые APK запечены в ROM: Store, Beam v2 Material 3, VPN Hub,\n  маскировка, VPN/DPI конфиг\n- Идеи по FerOS 3.0 (Android 13) — в `docs/FEROS30_IDEAS.md`"
     }
   ]
 }
