@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1796219300,
-      "filename": "FerOS-2.5-20261202-OFFICIAL-Mi8937_4_19.zip",
-      "id": "6d464047bd4f92674b4df11d859a4825191551e82f96e64d19cc52147d7b03d0",
+      "datetime": 1797030045,
+      "filename": "FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-DUALSIG.zip",
+      "id": "12180ca902d70c94e93ac2731ce8c24d39c9896c30924f320ee76d3c334c5164",
       "romtype": "official",
-      "size": 986082799,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.5/FerOS-2.5-20261202-OFFICIAL-Mi8937_4_19.zip",
+      "size": 978424985,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.7/FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-DUALSIG.zip",
       "version": "2.5",
-      "changelog": "## 2.5 — 2026-12-02 (Android 12, OFFICIAL)\n\nПоследнее обновление перед переходом на Android 13 (FerOS 3.0).\n\n- **FerOS New Year**: отсчёт дней до 1 января 2027 с правильным склонением,\n  в 00:00 — анимация «С НОВЫМ ГОДОМ» + ёлка с игрушками + «2027», затем\n  приложение само отключается и удаляет данные\n- Исправлены иконки: newyear и plugin-sample (round/обычные)\n- Все обновлённые APK запечены в ROM: Store, Beam v2 Material 3, VPN Hub,\n  маскировка, VPN/DPI конфиг\n- Идеи по FerOS 3.0 (Android 13) — в `docs/FEROS30_IDEAS.md`"
+      "changelog": "## 2.7 — 2026-12-12 (Android 12, OFFICIAL, OTA)\n\nSecurity- и функциональный релиз. С 2.5 обновление идёт по воздуху (переходный dual-signed пакет), далее OTA штатно.\n\n- **FDrop** вместо Beam/BeamV2: защищённая передача файлов по LAN (одноразовый QR-токен, пиннинг сертификата)\n- **FerOS Linux**: одна кнопка — Kali (proot/Termux), рабочий стол LXQt, Linux-программы\n- **FerOS Guard**: duress-PIN уводит в гостевого пользователя и чистит буфер обмена\n- **FerOS Themes**: конструктор акцентной темы\n- Удалены: FerOS Care, FerOS Drop, FerOS Beam, FerOS Beam v2, FerOS Update\n- Скорость: zram 150% RAM, кэш-заморозка приложений, лимит зарядки 80%\n- **OTA починен**: Updater больше не требует равенства версий\n- **Фикс bootloop**: super-layout — разделы больше не выходят за физический system-раздел\n- Подпись: приватные ключи FerOS вместо публичного AOSP testkey\n\nС 2.5 из-за смены ключа подписи рекомендуется factory reset, либо установка через TWRP."
     }
   ]
 }
