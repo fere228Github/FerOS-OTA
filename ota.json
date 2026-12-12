@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1797030045,
+      "datetime": 1797087575,
       "filename": "FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-DUALSIG.zip",
-      "id": "1fe25e74fdf258e099036fb9d714b1450c939aea6ccf37bbe1adc65642675ae3",
+      "id": "02f15426458c526608f40c906ff10cd21ac3c9133b79d2aaea4495238e8fa8cb",
       "romtype": "official",
-      "size": 978421913,
+      "size": 978477545,
       "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.7/FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-DUALSIG.zip",
       "version": "2.5",
-      "changelog": "## 2.7 — 2026-12-12 (Android 12, OFFICIAL, OTA)\n\nSecurity- и функциональный релиз. С 2.5 обновление идёт по воздуху (переходный dual-signed пакет), далее OTA штатно.\n\n- **FDrop** вместо Beam/BeamV2: защищённая передача файлов по LAN (одноразовый QR-токен, пиннинг сертификата)\n- **FerOS Linux**: одна кнопка — Kali (proot/Termux), рабочий стол LXQt, Linux-программы\n- **FerOS Guard**: duress-PIN уводит в гостевого пользователя и чистит буфер обмена\n- **FerOS Themes**: конструктор акцентной темы\n- Удалены: FerOS Care, FerOS Drop, FerOS Beam, FerOS Beam v2, FerOS Update\n- Скорость: zram 150% RAM, кэш-заморозка приложений, лимит зарядки 80%\n- **OTA починен**: Updater больше не требует равенства версий\n- **Фикс bootloop**: super-layout — разделы больше не выходят за физический system-раздел; whitelist privapp-permissions полный (MANAGE_USERS, DELETE_PACKAGES)\n- Подпись: приватные ключи FerOS вместо публичного AOSP testkey\n\nС 2.5 из-за смены ключа подписи рекомендуется factory reset, либо установка через TWRP."
+      "changelog": "## 2.7 — 2026-12-12 (Android 12, OFFICIAL, OTA)\n\nSecurity- и функциональный релиз. С 2.5 обновление идёт по воздуху (переходный dual-signed пакет), далее OTA штатно.\n\n- **FDrop** вместо Beam/BeamV2: защищённая передача файлов по LAN (одноразовый QR-токен, пиннинг сертификата)\n- **FerOS Linux**: одна кнопка — Kali (proot/Termux), рабочий стол LXQt, Linux-программы\n- **FerOS Guard**: duress-PIN уводит в гостевого пользователя и чистит буфер обмена\n- **FerOS Themes**: конструктор акцентной темы (иконки, фикс краша)\n- Удалены: FerOS Care, FerOS Drop, FerOS Beam, FerOS Beam v2, FerOS Update\n- Скорость: zram 150% RAM, кэш-заморозка приложений, лимит зарядки 80%\n- **OTA починен**: Updater больше не требует равенства версий\n- **Фикс bootloop**: super-layout — разделы больше не выходят за физический system-раздел; whitelist privapp-permissions полный (MANAGE_USERS, DELETE_PACKAGES)\n- Termux/Lawnchair/NHKeyboard: подпись platform (иначе PMS не ставит пакеты)\n- Подпись: приватные ключи FerOS вместо публичного AOSP testkey\n\nС 2.5 из-за смены ключа подписи рекомендуется factory reset, либо установка через TWRP."
     }
   ]
 }
