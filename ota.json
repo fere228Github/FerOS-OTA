@@ -1,14 +1,24 @@
 {
-  "response": [
-    {
-      "datetime": 1797095185,
-      "filename": "FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-TRANSITION.zip",
-      "id": "1e1c73b9dcd26bc0f9fcc397ecfdf96b2d02df61986de8b1de398d3c04a49f53",
-      "romtype": "official",
-      "size": 978513585,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.7/FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-TRANSITION.zip",
-      "version": "2.5",
-      "changelog": "## 2.7 — 2026-12-12 (Android 12, OFFICIAL, OTA)\n\nSecurity- и функциональный релиз. С 2.5 обновление идёт по воздуху (переходный пакет с whole-file подписью), далее OTA штатно.\n\n- **FDrop** вместо Beam/BeamV2: защищённая передача файлов по LAN (одноразовый QR-токен, пиннинг сертификата)\n- **FerOS Linux**: одна кнопка — Kali (proot/Termux), рабочий стол LXQt, Linux-программы\n- **FerOS Guard**: duress-PIN уводит в гостевого пользователя и чистит буфер обмена\n- **FerOS Themes**: конструктор акцентной темы (иконки, фикс краша)\n- Удалены: FerOS Care, FerOS Drop, FerOS Beam, FerOS Beam v2, FerOS Update\n- Скорость: zram 150% RAM, кэш-заморозка приложений, лимит зарядки 80%\n- **OTA починен**: Updater больше не требует равенства версий\n- **Фикс bootloop**: super-layout — разделы больше не выходят за физический system-раздел; whitelist privapp-permissions полный (MANAGE_USERS, DELETE_PACKAGES)\n- Termux/Lawnchair/NHKeyboard: подпись platform (иначе PMS не ставит пакеты)\n- Подпись: приватные ключи FerOS вместо публичного AOSP testkey\n\nС 2.5 из-за смены ключа подписи рекомендуется factory reset, либо установка через TWRP."
-    }
-  ]
+    "response":  [
+                     {
+                         "datetime":  1797747034,
+                         "filename":  "FerOS-2.8-20261220-UNOFFICIAL-Mi8937_4_19.zip",
+                         "id":  "d50ca03b2f9d83ff4763d9d788da33070f57257e1fee88c7268b8d8bb38a029c",
+                         "romtype":  "official",
+                         "size":  1464582000,
+                         "url":  "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.8/FerOS-2.8-20261220-UNOFFICIAL-Mi8937_4_19.zip",
+                         "version":  "2.8",
+                         "changelog":  "## 2.8 — 2026-12-20\n\n- Фергус: локальный ИИ-ассистент на llama.cpp + Qwen2.5-0.5B Q4_K_M (инференс на телефоне, без сервера)\n- Модель 469 МБ в /system, загружается только на время ответа\n- Быстрые команды: фонарик, Wi-Fi, Bluetooth, громкость, будильник, звонки, приложения, время, батарея, поиск\n- Голосовой ввод и озвучка через системные движки\n- Кастомное ядро 4.19 (mithorium)"
+                     },
+                     {
+                         "datetime":  1797095185,
+                         "filename":  "FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-TRANSITION.zip",
+                         "id":  "1e1c73b9dcd26bc0f9fcc397ecfdf96b2d02df61986de8b1de398d3c04a49f53",
+                         "romtype":  "official",
+                         "size":  978513585,
+                         "url":  "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.7/FerOS-2.7-20261212-OFFICIAL-Mi8937_4_19-TRANSITION.zip",
+                         "version":  "2.5",
+                         "changelog":  "## 2.7 вЂ” 2026-12-12 (Android 12, OFFICIAL, OTA)\n\nSecurity- Рё С„СѓРЅРєС†РёРѕРЅР°Р»СЊРЅС‹Р№ СЂРµР»РёР·. РЎ 2.5 РѕР±РЅРѕРІР»РµРЅРёРµ РёРґС‘С‚ РїРѕ РІРѕР·РґСѓС…Сѓ (РїРµСЂРµС…РѕРґРЅС‹Р№ РїР°РєРµС‚ СЃ whole-file РїРѕРґРїРёСЃСЊСЋ), РґР°Р»РµРµ OTA С€С‚Р°С‚РЅРѕ.\n\n- **FDrop** РІРјРµСЃС‚Рѕ Beam/BeamV2: Р·Р°С‰РёС‰С‘РЅРЅР°СЏ РїРµСЂРµРґР°С‡Р° С„Р°Р№Р»РѕРІ РїРѕ LAN (РѕРґРЅРѕСЂР°Р·РѕРІС‹Р№ QR-С‚РѕРєРµРЅ, РїРёРЅРЅРёРЅРі СЃРµСЂС‚РёС„РёРєР°С‚Р°)\n- **FerOS Linux**: РѕРґРЅР° РєРЅРѕРїРєР° вЂ” Kali (proot/Termux), СЂР°Р±РѕС‡РёР№ СЃС‚РѕР» LXQt, Linux-РїСЂРѕРіСЂР°РјРјС‹\n- **FerOS Guard**: duress-PIN СѓРІРѕРґРёС‚ РІ РіРѕСЃС‚РµРІРѕРіРѕ РїРѕР»СЊР·РѕРІР°С‚РµР»СЏ Рё С‡РёСЃС‚РёС‚ Р±СѓС„РµСЂ РѕР±РјРµРЅР°\n- **FerOS Themes**: РєРѕРЅСЃС‚СЂСѓРєС‚РѕСЂ Р°РєС†РµРЅС‚РЅРѕР№ С‚РµРјС‹ (РёРєРѕРЅРєРё, С„РёРєСЃ РєСЂР°С€Р°)\n- РЈРґР°Р»РµРЅС‹: FerOS Care, FerOS Drop, FerOS Beam, FerOS Beam v2, FerOS Update\n- РЎРєРѕСЂРѕСЃС‚СЊ: zram 150% RAM, РєСЌС€-Р·Р°РјРѕСЂРѕР·РєР° РїСЂРёР»РѕР¶РµРЅРёР№, Р»РёРјРёС‚ Р·Р°СЂСЏРґРєРё 80%\n- **OTA РїРѕС‡РёРЅРµРЅ**: Updater Р±РѕР»СЊС€Рµ РЅРµ С‚СЂРµР±СѓРµС‚ СЂР°РІРµРЅСЃС‚РІР° РІРµСЂСЃРёР№\n- **Р¤РёРєСЃ bootloop**: super-layout вЂ” СЂР°Р·РґРµР»С‹ Р±РѕР»СЊС€Рµ РЅРµ РІС‹С…РѕРґСЏС‚ Р·Р° С„РёР·РёС‡РµСЃРєРёР№ system-СЂР°Р·РґРµР»; whitelist privapp-permissions РїРѕР»РЅС‹Р№ (MANAGE_USERS, DELETE_PACKAGES)\n- Termux/Lawnchair/NHKeyboard: РїРѕРґРїРёСЃСЊ platform (РёРЅР°С‡Рµ PMS РЅРµ СЃС‚Р°РІРёС‚ РїР°РєРµС‚С‹)\n- РџРѕРґРїРёСЃСЊ: РїСЂРёРІР°С‚РЅС‹Рµ РєР»СЋС‡Рё FerOS РІРјРµСЃС‚Рѕ РїСѓР±Р»РёС‡РЅРѕРіРѕ AOSP testkey\n\nРЎ 2.5 РёР·-Р·Р° СЃРјРµРЅС‹ РєР»СЋС‡Р° РїРѕРґРїРёСЃРё СЂРµРєРѕРјРµРЅРґСѓРµС‚СЃСЏ factory reset, Р»РёР±Рѕ СѓСЃС‚Р°РЅРѕРІРєР° С‡РµСЂРµР· TWRP."
+                     }
+                 ]
 }
