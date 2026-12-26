@@ -1,24 +1,14 @@
 {
-    "response": [
-        {
-            "datetime": 1797916509,
-            "filename": "FerOS-2.13-20261222-UNOFFICIAL-Mi8937_4_19.zip",
-            "id": "c2c196327c85b203f392fa8d0bd17dc8c58a451b5d530ff5f51f73d5fe2f7aa0",
-            "romtype": "official",
-            "size": 1596891033,
-            "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.13/FerOS-2.13-20261222-UNOFFICIAL-Mi8937_4_19.zip",
-            "version": "2.13",
-            "changelog": "## 2.13 ? 2026-12-22\n\n- **??????? (??? Google Play):** ??????????????? Aurora Store ? F-Droid ??? ????????????????? ????????? ??????? ? ???????????? ?? ????? ????????? ??????????.\n- **FerOS Recovery Wi?Fi:** ????????? ?????????? ????? ? `feros_wifi.conf` (??????? ?????, ???? ??????? ??????????) + ???????? ?????????.\n- **SetupWizard:** ?????????? Wi?Fi ??? recovery ? ??????? `network={...}` (????? ??????? ????????? ?????, ?????? ?????????????).\n- **???????? 2.12:** ???? ?????, M3 boot-????????, ????? ??????, FerOS ????, FerOS Proxy, ?????? FerOS ? Settings, Guard ? Settings, ???????????."
-        },
-        {
-            "datetime": 1797904944,
-            "filename": "FerOS-2.12-20261222-UNOFFICIAL-Mi8937_4_19.zip",
-            "id": "f636e7e6b23962d4242db8b2cb40a120f09e41cddbd34ab76933b179caebd706",
-            "romtype": "official",
-            "size": 1581042757,
-            "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.12/FerOS-2.12-20261222-UNOFFICIAL-Mi8937_4_19.zip",
-            "version": "2.12",
-            "changelog": "FerOS 2.12"
-        }
-    ]
+  "response": [
+    {
+      "datetime": 1798263462,
+      "filename": "FerOS-2.14.1-20261226-UNOFFICIAL-Mi8937_4_19.zip",
+      "id": "fe7d257a1d8b802cf137b1ed9021e950e3bd6831a8b7d6656c5c5de0ed7d88c0",
+      "romtype": "official",
+      "size": 1603171702,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.14.1/FerOS-2.14.1-20261226-UNOFFICIAL-Mi8937_4_19.zip",
+      "version": "2.14.1",
+      "changelog": "## 2.14.1 — 2026-12-26 (Android 12, OFFICIAL, OTA)\n\n### Material You\n- Все приложения FerOS переведены на динамическую палитру Android 12 (Monet:\n  system_accent1/2/3, system_neutral1/2) со светлой и тёмной темами.\n- **Фергус**: новые пузыри сообщений, поле ввода, кнопки отправки и микрофона.\n- **FerOS Guard**: новый интерфейс в стиле Material You (карточки, чипы выбора\n  времени, переключатели), новый PIN-пад в LockActivity.\n- **FerOS Proxy**: новый интерфейс, проверка прокси через example.com вместо Google.\n- **FerOS Store**: карточки приложений, кнопки, обработка статуса установки.\n- **FerOS Setup**: динамические цвета карточек, выбора языка и точек прогресса.\n- **FDrop** и **FerOS New Year**: цвета и кнопки по системной палитре.\n\n### Исправления\n- Guard: исправлено переключение на гостевой профиль (UserManager.switchUser\n  отсутствует в Android 12 — теперь ActivityManager.switchUser).\n- Guard: добавлены WRITE_SECURE_SETTINGS и FOREGROUND_SERVICE, сервис стал\n  foreground и не убивается системой; открытие из Настроек (exported + MANAGE_USERS).\n- Guard: убран нерабочий Firewall (блокировался SELinux) — нет мёртвой кнопки.\n- webview_safe_browsing_enabled = 1 (было 0).\n- FDrop: usesCleartextTraffic = false.\n- Убран брендинг FerOS Security из Settings (96 файлов), Setup и init.rc.\n- OTA-адрес в дереве возвращён на FerOS-OTA.\n- Удалены дубли PRODUCT_COPY_FILES и лишние записи whitelist (FerOS Themes).\n\n### Загрузочная анимация\n- Возвращена обычная анимация FerOS (шестерёнки + F + FerOS) вместо\n  Security-варианта с щитом и подписью «Security»."
+    }
+  ]
 }
