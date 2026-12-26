@@ -1,14 +1,14 @@
 {
   "response": [
     {
-      "datetime": 1798263462,
-      "filename": "FerOS-2.14.1-20261226-UNOFFICIAL-Mi8937_4_19.zip",
-      "id": "fe7d257a1d8b802cf137b1ed9021e950e3bd6831a8b7d6656c5c5de0ed7d88c0",
+      "datetime": 1798267615,
+      "filename": "FerOS-2.15-20261226-UNOFFICIAL-Mi8937_4_19.zip",
+      "id": "75028ef89ead1c8256a41ad6c3fd1fe132a12e674cb79ac85979552eb47fabe0",
       "romtype": "official",
-      "size": 1603171702,
-      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.14.1/FerOS-2.14.1-20261226-UNOFFICIAL-Mi8937_4_19.zip",
-      "version": "2.14.1",
-      "changelog": "## 2.14.1 — 2026-12-26 (Android 12, OFFICIAL, OTA)\n\n### Material You\n- Все приложения FerOS переведены на динамическую палитру Android 12 (Monet:\n  system_accent1/2/3, system_neutral1/2) со светлой и тёмной темами.\n- **Фергус**: новые пузыри сообщений, поле ввода, кнопки отправки и микрофона.\n- **FerOS Guard**: новый интерфейс в стиле Material You (карточки, чипы выбора\n  времени, переключатели), новый PIN-пад в LockActivity.\n- **FerOS Proxy**: новый интерфейс, проверка прокси через example.com вместо Google.\n- **FerOS Store**: карточки приложений, кнопки, обработка статуса установки.\n- **FerOS Setup**: динамические цвета карточек, выбора языка и точек прогресса.\n- **FDrop** и **FerOS New Year**: цвета и кнопки по системной палитре.\n\n### Исправления\n- Guard: исправлено переключение на гостевой профиль (UserManager.switchUser\n  отсутствует в Android 12 — теперь ActivityManager.switchUser).\n- Guard: добавлены WRITE_SECURE_SETTINGS и FOREGROUND_SERVICE, сервис стал\n  foreground и не убивается системой; открытие из Настроек (exported + MANAGE_USERS).\n- Guard: убран нерабочий Firewall (блокировался SELinux) — нет мёртвой кнопки.\n- webview_safe_browsing_enabled = 1 (было 0).\n- FDrop: usesCleartextTraffic = false.\n- Убран брендинг FerOS Security из Settings (96 файлов), Setup и init.rc.\n- OTA-адрес в дереве возвращён на FerOS-OTA.\n- Удалены дубли PRODUCT_COPY_FILES и лишние записи whitelist (FerOS Themes).\n\n### Загрузочная анимация\n- Возвращена обычная анимация FerOS (шестерёнки + F + FerOS) вместо\n  Security-варианта с щитом и подписью «Security»."
+      "size": 1609867157,
+      "url": "https://github.com/fere228Github/FerOS-OTA/releases/download/v2.15/FerOS-2.15-20261226-UNOFFICIAL-Mi8937_4_19.zip",
+      "version": "2.15",
+      "changelog": "## 2.15 — 2026-12-26 (Android 12, OFFICIAL, OTA)\n\n### Material You и оформление\n- **FerOS Setup**: Pixel-style иконки Material You (бейджи в primaryContainer) на всех\n  шагах визарда, динамические цвета, скруглённые карточки.\n- **Оформление** (Настройки → FerOS → Обои и часы блокировки):\n  - пикер обоев: фирменные обои FerOS + 4 градиента на основе системной палитры Monet;\n  - установка отдельно на рабочий стол, экран блокировки или на оба;\n  - **5 стилей часов экрана блокировки**: обычные, serif, жирные, моно, тонкие\n    (SystemUI применяет стиль на лету).\n- SystemUI: чтение настройки feros_lock_clock_style в KeyguardClockSwitch.\n\n### FDrop → LocalSend\n- Добавлена совместимость с **LocalSend v2**: HTTPS-сервер на порту 53317\n  (GET /api/localsend/v2/info, POST register / prepare-upload / upload / cancel),\n  UDP-multicast обнаружение 224.0.0.167:53317, отправка файлов на найденные\n  устройства LocalSend, приём файлов в Download/FDrop.\n- Старый протокол FDrop (порт 8918, QR-паринг) сохранён для совместимости.\n- В карточке LocalSend в FDrop отображаются найденные устройства и кнопка отправки.\n\n### OTA\n- Исправлена дата сборки в build.prop (устаревший кэш buildinfo.prop) —\n  Updater снова корректно видит новые обновления."
     }
   ]
 }
